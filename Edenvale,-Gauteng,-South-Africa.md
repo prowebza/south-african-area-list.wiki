@@ -53,6 +53,8 @@ Klopperpark
 Lakeside
 Lihnksfield
 Linbro Park
+Lombardy
+Lombardy East
 Longmeadow
 Longmeadow Business Estate
 Lyndhurst
@@ -72,8 +74,7 @@ Sebenza
 Senderwood
 Silvamonte
 Solheim
-St Andries
-Strelitzia
+St Andrews
 Sunningdale
 Sunny Rock
 Sunnyridge
@@ -81,9 +82,9 @@ Sydenham
 The Isle
 Thorn Valley Estate
 Thornhill Estate
-Tunnel Industrial
-Wallbart
+Tunney Industrial
+Tunney
 Waterstone Park
 Westlake Eco Estate
-Wilbert
+Wilbart
 Woodmere
